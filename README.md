@@ -1,6 +1,5 @@
 # EV-Battery-Life-Prediction-Using-Enhanced-TCN-and-SVQR
 
-# EV Lithium Battery Life Prediction Using Enhanced TCN and SVQR
 
 ### Uncertainty-Aware State of Health (SoH) Estimation for Electric Vehicle Batteries
 
